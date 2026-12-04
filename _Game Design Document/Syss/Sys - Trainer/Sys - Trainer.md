@@ -1,7 +1,7 @@
 # Index
 %% Begin Landmark %%
 - **[[Sys - Collecting Pokemon]]**
-	- [[Sys - Teams]]
+	- [[Sys - Team and Miniteams]]
 - **Sys - Raising Pokemon**
 	- [[Sys - Amity and Contentment]]
 	- [[Sys - Complimenting Pokemon]]

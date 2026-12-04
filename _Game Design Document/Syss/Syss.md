@@ -9,7 +9,7 @@
 		- [[Fifth Move]]
 		- [[SP]]
 - **Sys - Crafting**
-	- [[Sys - Items]]
+	- [[Sys - Items and Resources]]
 - **Sys - Government**
 	- **Sys - Economy**
 		- [[Economy Design]]
@@ -40,7 +40,7 @@
 	- [[Researcher]]
 - **[[Sys - Trainer]]**
 	- **[[Sys - Collecting Pokemon]]**
-		- [[Sys - Teams]]
+		- [[Sys - Team and Miniteams]]
 	- **Sys - Raising Pokemon**
 		- [[Sys - Amity and Contentment]]
 		- [[Sys - Complimenting Pokemon]]

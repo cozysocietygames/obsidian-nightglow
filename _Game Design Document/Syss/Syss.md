@@ -40,6 +40,7 @@
 	- **[[Sys - Collecting Pokemon]]**
 		- [[Sys - Teams]]
 	- **Sys - Raising Pokemon**
+		- [[Sys - Amity and Contentment]]
 		- [[Sys - Complimenting Pokemon]]
 
 %% End Waypoint %%

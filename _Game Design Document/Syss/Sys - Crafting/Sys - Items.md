@@ -12,7 +12,7 @@ Design a system of gatherable and usable items that:
 	- being Pokemon-related
 # Overview
 %% A summary of how the system should behave once built. %%
-An item is simply composed of its properties. For example, a Blue Apricorn can be of composed by the following properties: `Flavor:Dry`, `Material:Apricorn` and `PrimaryColor:Blue` properties, while a berry might have 
+An item is simply defined by the composition of its properties. For example, a Blue Apricorn can be of composed by the following properties: `Apricorn`, `Dry Flavor`,  and `Blue` properties, while a Lum Berry might be composed by 
 
 # Behavior, Interface, Mechanics
 %%  How the system works, in technical language, as specific as possible. %%

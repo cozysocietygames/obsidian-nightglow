@@ -3,10 +3,14 @@
 %%
 # Objectives
 %% What the team is trying to achieve by building this system. %%
-Design a system of gatherable and usable items that:
-- createms
-- presents doable primary challenges that can appeal to the players somewhere in between casual and hardcore. 
-- presents difficult secondary or tertiary challenges in collecting Pokemon that appeals to completionists.
+Design a system of gatherable and usable resources that:
+- act at the core of the Economy system by:
+	- defining different kinds of utility, availability, and geographical distribution, indirectly affecting supply and demand.
+- act at the core of the Crafting system by:
+	- defining the possible crafting loops.
+- represent the fiction of rebuilding Pokemon society by:
+	- being Pokemon-centric
+	- 
 # Overview
 %% A summary of how the system should behave once built. %%
 # Behavior, Interface, Mechanics

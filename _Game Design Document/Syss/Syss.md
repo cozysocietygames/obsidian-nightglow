@@ -8,6 +8,8 @@
 			- [[Supercharging & Planning]]
 		- [[Fifth Move]]
 		- [[SP]]
+- **Sys - Crafting**
+	- [[Sys - Items]]
 - **Sys - Government**
 	- **Sys - Economy**
 		- [[Economy Design]]

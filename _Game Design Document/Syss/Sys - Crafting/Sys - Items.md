@@ -12,6 +12,8 @@ Design a system of gatherable and usable items that:
 	- being Pokemon-related
 # Overview
 %% A summary of how the system should behave once built. %%
+An item can have certain types, such as `Material`, `Consumable`, `` or some other properties
+
 # Behavior, Interface, Mechanics
 %%  How the system works, in technical language, as specific as possible. %%
 ## Item Categories

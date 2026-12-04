@@ -12,7 +12,7 @@ Design a system of gatherable and usable items that:
 	- being Pokemon-related
 # Overview
 %% A summary of how the system should behave once built. %%
-An item can have one or more types, like `Material`, or `Culinary`, `Tech`, or some other category we can think of. These categories can be composed of several properties. For example, a Blue Apricorn can be of the `Culinary` type composed by the `Dry Flavor` property, while also 
+An item is simply composed of its properties. For example, a Blue Apricorn can be of composed by the following properties: `Flavor:Dry`, `Material:Apricorn` and `PrimaryColor:Blue` properties, while a berry might have 
 
 # Behavior, Interface, Mechanics
 %%  How the system works, in technical language, as specific as possible. %%

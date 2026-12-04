@@ -9,7 +9,7 @@
 		- [[Fifth Move]]
 		- [[SP]]
 - **Sys - Crafting**
-	- [[Sys - Items and Resources]]
+	- [[Sys - Items]]
 - **Sys - Government**
 	- **Sys - Economy**
 		- [[Economy Design]]

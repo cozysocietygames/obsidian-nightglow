@@ -3,19 +3,17 @@
 %%
 # Objectives
 %% What the team is trying to achieve by building this system. %%
-Design a system of gatherable and usable resources that:
+Design a system of gatherable and usable items that:
 - act at the core of the Economy system by:
 	- defining different kinds of utility, availability, and geographical distribution, indirectly affecting supply and demand.
 - act at the core of the Crafting system by:
-	- defining the possible crafting loops.
+	- defining fun crafting loops.
 - represent the fiction of rebuilding Pokemon society by:
-	- being Pokemon-centric
-	- 
+	- being Pokemon-related
 # Overview
 %% A summary of how the system should behave once built. %%
 # Behavior, Interface, Mechanics
 %%  How the system works, in technical language, as specific as possible. %%
-
 ## Item Categories
 
 

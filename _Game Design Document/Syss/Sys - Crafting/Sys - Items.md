@@ -12,7 +12,7 @@ Design a system of gatherable and usable items that:
 	- being Pokemon-related
 # Overview
 %% A summary of how the system should behave once built. %%
-An item is simply defined by the composition of its Properties. Properties can be categorized into `Material`, `Culinary`, `Medicinal`, `Descriptive`, along with any other category we can think of. A Property is typically referred to by its label but can be  complex object with a score or a date attached. For example, a Blue Apricorn can be composed of the following properties: `Apricorn (Material)`, `Dry Flavor (Culinary)`,  and `Blue (Descriptive)`. A Cheri Berry might be composed of `Berry (Culinary)`, `Spicy Flavor 10 (Culinary)`,  `Smooth Flavor 25 (Culinary)` `Paralysis Cure (Medicinal)`, `Red (Descriptive)`.  
+An item is simply defined by the composition of its Properties. Properties can be categorized into `Material`, `Culinary`, `Medicinal`, `Descriptive`, along with any other category we can think of. A Property is typically referred to by its label for simplicity but can be a complex object with fields attached. For example, a Blue Apricorn can be composed of the following properties: `Apricorn (Material)`, `Dry Flavor (Culinary)`,  and `Blue (Descriptive)`. A Cheri Berry might be composed of `Berry (Culinary)`, `Spicy Flavor (Culinary)`,  `Smooth Flavor (Culinary)` `Paralysis Cure (Medicinal)`, `Red (Descriptive)`.  In this case `Spicy Flavor` would have a score of 10 and `Smooth Flavor` would creat
 
 # Behavior, Interface, Mechanics
 %%  How the system works, in technical language, as specific as possible. %%

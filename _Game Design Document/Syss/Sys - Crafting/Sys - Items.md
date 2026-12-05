@@ -14,7 +14,7 @@ Design a system of gatherable and usable items that:
 %% A summary of how the system should behave once built. %%
 An item is simply defined by the composition of its Properties.A Property is typically referred to by its label for simplicity but can be a complex object with fields attached. For example, a Blue Apricorn can be composed of the following properties: `Apricorn`, `Dry`,  and `Blue`. A Cheri Berry might be composed of `Berry`, `Spicy (value:10)`,  `Smooth (value:25)`, `Paralysis Cure`,  and `Red`.
 
-It is important that if we do give items a "primary category" for inventory management, properties should not be dependent on them. (ie. A property like `Hard` may be attached to a `Material (Cat.)` like Wood, but also a `Food (Cat.)` like Chesto Berry. But vice versa is not necessarily true: the category may be dependent on the properties. i.e., we may decide Stone is primarily under the Material category because it has many material-ish properties.)
+It is important that if we do give items a "primary category" for inventory management, properties should not be dependent on them. (ie. A property like `Hard` may be attached to a `Material (Cat.)` item like Wood to indicate structural properties, but it may also be attached to a `Food (Cat.)` item like Chesto Berry to indicate a food texture. But vice versa is not necessarily true: the category may be dependent on the properties. i.e., we may decide Stone is primarily under the Material category because it has many material-ish properties.)
 # Behavior, Interface, Mechanics
 %%  How the system works, in technical language, as specific as possible. %%
 ## Item Categories

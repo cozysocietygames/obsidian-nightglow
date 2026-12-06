@@ -31,19 +31,26 @@ Friendship goes from 0 to 255, and is the standard stat in Pokemon.
 ## Amity
 Amity 
 ## Contentment
-### Proposal 1
-Contentment is tracked purely by the temporary buffs or debuffs that a Pokemon has. Proposed buffs and debuffs:
+### Proposal 1 - Weekly Model
+Contentment is evaluated weekly. At the start of each week, a Pokemon gains buffs or debuffs based on activity last week. The Pokemon's Contentment for the current week is derived from those buffs.
 #### Portions
 Based on the number `p` of portions they had last week:
-- `+10 Abundant Portions last week`: `p > minprtn`
-- `+0  Sufficient portions last week`:  `p = minprtn`
-- `-10 Too few portions last week`: `0 < p < minprtn` 
-- `-20 No portions last week`: `p = 0` 
+- `+20 Abundant Portions`: `p > minprtn`
+- `+10  Sufficient Portions`:  `p = minprtn`
+- `-20 Few portions`: `0 < p < minprtn` 
+- `-30 No portions`: `p = 0` 
 
 #### Diet Complexity
 Based on the variety of food they ate last week:
-- `+10 Complex Diet` - ate at least one full meal
-- `+0` - 
+- `+10 Complex Diet` : ate at least one full meal last week
+- `+5  Simple Diet` : ate at least one snack but no full meal last week
+- `-5 Survivalist Diet` : did not eat a snack or a full meal last week
+
+Based on the flavor of food they ate last week:
+- `+5 Enjoyable Flavors`: ate more portions with flavors that they liked than they disliked
+-  `-5 Unenjoyable Flavors`: ate more portions with flavors that they disliked than they liked.
+#### Groomed
+
 
 # Balance
 %% Progression calculations, level scaling, probabilities. For smaller systems, a table is enough. %%

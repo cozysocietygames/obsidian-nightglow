@@ -35,10 +35,14 @@ Amity
 Contentment is evaluated weekly. At the start of each week, all Contentment modifiers expire and they gain new modifiers based on activity last week. The Pokemon's Contentment for the current week is derived from the sum total of those modifiers.
 #### Portions
 Based on the number `p` of portions they had last week:
-- `++ Abundant Portions`: `p > minprtn`
-- `+  Sufficient Portions`:  `p = minprtn`
-- `-  Few portions`: `0 < p < minprtn` 
-- `-- No portions`: `p = 0` 
+- `++ Satisfying Portions`: `p = minprtn + 1`
+- `+  Enough Portions`:  `p = minprtn`
+- `-  Few Portions`: `0 < p < minprtn` 
+- `-- No Portions`: `p = 0` 
+
+If we want to control pacing, we could track what days the portions were fed, and make sure they are at least on different ways. If they ate a disproportionate number of portions in one day, we could introduce a negative modifier:
+- `- Irregular Eating`: More than two portions within one day
+	- This makes the optimal strategy to feed a Pokemon on at least two days: if they want to trigger `Satisfying Portions`, they'll need 3 portions, which have to be fed on at least two separate days. 
 
 #### Diet Complexity
 Based on the variety of food they ate last week:
@@ -62,9 +66,13 @@ Based on their Contentment last week:
 ### Proposal 2 - Daily Model
 Contentment is evaluated daily. At the start of each day, _some_ Contentment modifiers expire depending on their expiry dates and _some_ new modifiers are gained. The Pokemon's Contentment for the current day is derived from those buffs.
 #### Portions
-Based on :
-- `+ Recently Fed (4d)`: gained upon eating `minprtn/2` in a day. Duration renews when fed again.
-	- For pacing, we could 
+- `+ Recently Fed (4d)`: gained upon eating a portion. If already present, it gains a stack. Its expiry date is extended by the number of days necessary.
+
+If we want to control pacing, we could add a negative modifier if they are fed while the duration of `Recently Fed` is above a certain threshold, depending on how much we want to restrict it.
+- `- Overeating (?d)`: 
+
+- `++ Satisfying Portions (3d)`: gained if they have more stacks of `Recently Fed` than `minprtn` (and if `Overeating` isn't present)
+- `+ Enough Portions (3d)`: gained if they have stacks of `Recently Fed` equal to `minprtn` (and if `Overeating` isn't present)
 #### Diet Complexity
 Based on the variety of food they ate last week:
 - `+ Full Meal (7d)`: acquired once they eat a meal. Duration refreshes upon eating another meal while this is active.

@@ -63,13 +63,13 @@ Based on their Contentment last week:
 Contentment is evaluated daily. At the start of each day, _some_ Contentment modifiers expire depending on their expiry dates and _some_ new modifiers are gained. The Pokemon's Contentment for the current day is derived from those buffs.
 #### Portions
 Based on :
-- `+ Recently Fed (4d)`: gained upon eating `minprtn/2` in a day. Duration does not renew when fed again. Upon expiry, this modifier transforms into `Satiated`.
-- `+ Satiated (3d)`: gained upon expiry of `Recently Fed`. 
+- `+ Recently Fed (4d)`: gained upon eating `minprtn/2` in a day. Duration renews when fed again.
+	- For pacing, we could 
 #### Diet Complexity
 Based on the variety of food they ate last week:
 - `+ Full Meal (7d)`: acquired once they eat a meal. Duration refreshes upon eating another meal while this is active.
 - `+ Snack (3d)` : acquired once they eat a snack.
-- `- ` : did not eat a snack or a full meal last week.
+- `- Survivalist Diet` : did not eat a snack or a full meal last week
 
 Based on the flavor of food they ate today:
 - `+ Good Taste (1d)`: ate a portion whose flavor they liked.

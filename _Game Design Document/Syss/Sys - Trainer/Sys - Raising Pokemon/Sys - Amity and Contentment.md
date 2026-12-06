@@ -46,8 +46,8 @@ If we want to control pacing, we could track what days the portions were fed, an
 
 #### Diet Complexity
 Based on the variety of food they ate last week:
-- `+ Complex Diet` : ate at least one full meal last week
-- `+  Simple Diet` : ate at least one snack but no full meal last week
+- `+ Full Meal` : ate at least one full meal last week
+- `+ Snack` : ate at least one snack last week
 - `- Survivalist Diet` : did not eat a snack or a full meal last week
 
 Based on the flavor of food they ate last week:
@@ -66,18 +66,20 @@ Based on their Contentment last week:
 ### Proposal 2 - Daily Model
 Contentment is evaluated daily. At the start of each day, _some_ Contentment modifiers expire depending on their expiry dates and _some_ new modifiers are gained. The Pokemon's Contentment for the current day is derived from those buffs.
 #### Portions
-- `+ Recently Fed (4d)`: gained upon eating a portion. When more than one is gained it is presented as a single modifier with several stacks, but each one's expiry is tracked differently. 
+- `Recently Fed (7d)`: gained upon eating a portion. When more than one is gained it is presented as a single modifier with several stacks: the modifier's bonus doesn't actually stack but each one's expiry is tracked differently. 
 
-If we want to control pacing, we could add a negative modifier if they are fed while the duration of `Recently Fed` is above a certain threshold, depending on how much we want to restrict it.
-- `- Overeating (?d)`: 
+If we want to control pacing, we could add a negative modifier called:
+- `- Overeating (1d)` : gained upon eating a portion while the largest remaining duration of `Recently Fed` is greater than a certain threshold, depending on how much we want to restrict it.
 
-- `++ Satisfying Portions (3d)`: gained if they have more stacks of `Recently Fed` than `minprtn` (and if `Overeating` isn't present)
-- `+ Enough Portions (3d)`: gained if they have stacks of `Recently Fed` equal to `minprtn` (and if `Overeating` isn't present)
+- `++ Satisfying Portions (1d)`: gained at the start of the day if they have more stacks of `Recently Fed` than `minprtn` (and if `Overeating` isn't present). Immediately gets lost if `Overeating` is triggered.
+- `+ Enough Portions (1d)`: gained at the start of the day if they have stacks of `Recently Fed` equal to `minprtn` (and if `Overeating` isn't present). Immediately gets lost if `Overeating` is triggered.
+- `- Few Portions (1d)`: gained at the start of the day if they have less stacks of `Recently Fed` than `minprtn` Immediately reevaluated upon eating a portion.
+- `-- No Portions (1d)`: gained at the start of the day if they have no stacks of `Recently Fed`.  Immediately reevaluated upon eating a portion.
 #### Diet Complexity
 Based on the variety of food they ate last week:
-- `+ Full Meal (7d)`: acquired once they eat a meal. Duration refreshes upon eating another meal while this is active.
-- `+ Snack (3d)` : acquired once they eat a snack.
-- `- Survivalist Diet` : did not eat a snack or a full meal last week
+- `+ Full Meal (7d)`: gained once they eat a meal. Duration refreshes if this is acquired again while this is active.
+- `+ Snack (7d)` : gained once they eat a snack.
+- `- Survivalist Diet (1d)` : gained at the start of the day if neither `Full Meal` or `Snack` are present.
 
 Based on the flavor of food they ate today:
 - `+ Good Taste (1d)`: ate a portion whose flavor they liked. Not mutually exclusive to `Bad Taste`

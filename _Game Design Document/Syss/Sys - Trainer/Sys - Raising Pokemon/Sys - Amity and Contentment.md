@@ -59,14 +59,14 @@ Based on whether or not they were groomed last week:
 
 #### Streak
 Based on their Contentment last week:
-- `+ Cared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was positive last week
-- `- Uncared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was negative last week
+- `+ Feeling Loved` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was positive last week
+- `- Feeling Unloved` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was negative last week
 
 
 ### Proposal 2 - Daily Model
 Contentment is evaluated daily. At the start of each day, _some_ Contentment modifiers expire depending on their expiry dates and _some_ new modifiers are gained. The Pokemon's Contentment for the current day is derived from those buffs.
 #### Portions
-- `Recently Fed (7d)`: gained upon eating a portion. When more than one is gained it is presented as a single modifier with several stacks: the modifier's bonus doesn't actually stack but each one's expiry is tracked differently. 
+- `Recently Fed (7d)`: gained upon eating a portion. When more than one is gained it is presented as a single modifier with several stacks: each one's expiry is tracked differently. 
 
 If we want to control pacing, we could add a negative modifier called:
 - `- Overeating (1d)` : gained upon eating a portion while the largest remaining duration of `Recently Fed` is greater than a certain threshold, depending on how much we want to restrict it.
@@ -89,9 +89,9 @@ Based on whether or not they were groomed last week:
 - `+ Groomed (7d)`: gained upon grooming.
 
 #### Streak
-Based on their Contentment last week:
-- `+ Cared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was positive last week
-- `- Uncared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was negative last week
+Based on their Contentment right before daily reset:
+- `+ Feeling Loved` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was positive before daily reset
+- `- Feeling Unloved` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was negative before daily reset
 
 
 # Balance

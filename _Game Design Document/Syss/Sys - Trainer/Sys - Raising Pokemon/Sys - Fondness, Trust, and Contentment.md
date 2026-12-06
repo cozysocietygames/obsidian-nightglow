@@ -9,9 +9,13 @@ Design a system that:
 * Simulates some scaling difficulty of raising more and more Pokemon at a time
 	 ![[Pasted image 20261031104352.png|287]]
 * Creates some consequences such as Pokemon running away if they are not cared for well enough.
-* 
+* Addresses the following problems:
+	* The old system assigned Amity which decreased every time a Pokemon fainted, and increased every time they leveled up. This creates an aversion to letting your Pokemon faint, and is effectively unforgiving, because fainting *is* a common possibility, and loss *should* be a natural part of growth. Meanwhile, leveling up only gets harder the higher their current level, which means significantly less chances for them to increase their Amity.
+		* This in turn gave greater value to Amity-increasing items like: Amity Candies, Amity Cake Slices, and Amity Whole Cakes.
+	* 
 # Overview
 %% A summary of how the system should behave once built. %%
+
 The old system used a single stat (Amity) to determine a Pokemon's likelihood of running away: for every number it went below 20, it became more likely for it to run away.
 
 This new system intends to give players sufficient breathing room: the necessary parts (obligations) of raising a Pokemon should be low-frequency repeated tasks, while the only high-frequency tasks should be optional, but extra rewarding. Essentially, the design should revolve around Positive Reinforcement.

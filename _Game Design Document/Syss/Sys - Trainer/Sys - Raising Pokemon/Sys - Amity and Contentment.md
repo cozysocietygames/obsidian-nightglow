@@ -26,7 +26,7 @@ Consider the following optional actions that might provide bonuses:
 - Feed each of them more than their minimum portions.
 - Grooming them.
 
-Raising 
+
 
 # Balance
 %% Progression calculations, level scaling, probabilities. For smaller systems, a table is enough. %%

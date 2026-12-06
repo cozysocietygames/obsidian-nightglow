@@ -32,7 +32,7 @@ Friendship goes from 0 to 255, and is the standard stat in Pokemon.
 Amity 
 ## Contentment
 ### Proposal 1 - Weekly Model
-Contentment is evaluated weekly. At the start of each week, a Pokemon gains buffs or debuffs based on activity last week. The Pokemon's Contentment for the current week is derived from those buffs.
+Contentment is evaluated weekly. At the start of each week, a Pokemon's modifiergains modifiers based on activity last week. The Pokemon's Contentment for the current week is derived from the sum total of those modifiers.
 #### Portions
 Based on the number `p` of portions they had last week:
 - `++ Abundant Portions`: `p > minprtn`
@@ -60,7 +60,7 @@ Based on their Contentment last week:
 
 
 ### Proposal 2 - Daily Model
-Contentment is evaluated daily. At the start of each day, a Pokemon gains buffs or debuffs based on activity yesterday. The Pokemon's Contentment for the current day is derived from those buffs.
+Contentment is evaluated daily. At the start of each day, some modifiers expire. The Pokemon's Contentment for the current day is derived from those buffs.
 #### Portions
 Based on the number `p` of portions they had last week:
 - `++ Abundant Portions`: `p > minprtn`

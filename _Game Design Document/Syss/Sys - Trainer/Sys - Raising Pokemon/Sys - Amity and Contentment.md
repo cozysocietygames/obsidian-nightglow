@@ -35,30 +35,56 @@ Amity
 Contentment is evaluated weekly. At the start of each week, a Pokemon gains buffs or debuffs based on activity last week. The Pokemon's Contentment for the current week is derived from those buffs.
 #### Portions
 Based on the number `p` of portions they had last week:
-- `+20 Abundant Portions`: `p > minprtn`
-- `+10  Sufficient Portions`:  `p = minprtn`
-- `-10 Few portions`: `0 < p < minprtn` 
-- `-20 No portions`: `p = 0` 
+- `++ Abundant Portions`: `p > minprtn`
+- `+  Sufficient Portions`:  `p = minprtn`
+- `-  Few portions`: `0 < p < minprtn` 
+- `-- No portions`: `p = 0` 
 
 #### Diet Complexity
 Based on the variety of food they ate last week:
-- `+10 Complex Diet` : ate at least one full meal last week
-- `+5  Simple Diet` : ate at least one snack but no full meal last week
-- `-5  Survivalist Diet` : did not eat a snack or a full meal last week
+- `+ Complex Diet` : ate at least one full meal last week
+- `+  Simple Diet` : ate at least one snack but no full meal last week
+- `- Survivalist Diet` : did not eat a snack or a full meal last week
 
 Based on the flavor of food they ate last week:
-- `+5 Enjoyable Flavors`: ate more portions with flavors that they liked than they disliked
--  `-5 Unenjoyable Flavors`: ate more portions with flavors that they disliked than they liked.
+- `+ Enjoyable Flavors`: ate more portions with flavors that they liked than they disliked
+-  `- Unenjoyable Flavors`: ate more portions with flavors that they disliked than they liked.
 #### Groomed
 Based on whether or not they were groomed last week:
-- `+5 Groomed`: they were groomed at least once last week
+- `+ Groomed`: they were groomed at least once last week
 
 #### Streak
 Based on their Contentment last week:
-- `+5 Cared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was positive last week
-- `-5 Uncared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was negative last week
+- `+ Cared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was positive last week
+- `- Uncared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was negative last week
 
 
+### Proposal 2 - Daily Model
+Contentment is evaluated daily. At the start of each day, a Pokemon gains buffs or debuffs based on activity yesterday. The Pokemon's Contentment for the current day is derived from those buffs.
+#### Portions
+Based on the number `p` of portions they had last week:
+- `++ Abundant Portions`: `p > minprtn`
+- `+  Sufficient Portions`:  `p = minprtn`
+- `-  Few portions`: `0 < p < minprtn` 
+- `-- No portions`: `p = 0` 
+
+#### Diet Complexity
+Based on the variety of food they ate last week:
+- `+ Complex Diet` : ate at least one full meal last week
+- `+  Simple Diet` : ate at least one snack but no full meal last week
+- `- Survivalist Diet` : did not eat a snack or a full meal last week
+
+Based on the flavor of food they ate last week:
+- `+ Enjoyable Flavors`: ate more portions with flavors that they liked than they disliked
+-  `- Unenjoyable Flavors`: ate more portions with flavors that they disliked than they liked.
+#### Groomed
+Based on whether or not they were groomed last week:
+- `+ Groomed`: they were groomed at least once last week
+
+#### Streak
+Based on their Contentment last week:
+- `+ Cared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was positive last week
+- `- Uncared For` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was negative last week
 
 
 # Balance

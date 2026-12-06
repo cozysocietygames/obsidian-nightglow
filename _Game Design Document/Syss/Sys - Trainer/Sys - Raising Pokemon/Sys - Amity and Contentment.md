@@ -64,6 +64,8 @@ Contentment is evaluated daily. At the start of each day, _some_ Contentment mod
 #### Portions
 Based on :
 - `+ Recently Fed (4d)`: gained upon eating `minprtn/2` in a day. Duration does not renew when fed again. Upon expiry, this modifier transforms into `Satiated`.
+	- A submodifier of this is if they liked the flavor of what they ate.
+	- 
 - `+ Satiated (3d)`: gained upon expiry of `Recently Fed`. 
 
 #### Diet Complexity

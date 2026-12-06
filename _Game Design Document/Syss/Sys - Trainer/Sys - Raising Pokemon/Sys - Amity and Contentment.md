@@ -65,16 +65,15 @@ Contentment is evaluated daily. At the start of each day, _some_ Contentment mod
 Based on :
 - `+ Recently Fed (4d)`: gained upon eating `minprtn/2` in a day. Duration does not renew when fed again. Upon expiry, this modifier transforms into `Satiated`.
 - `+ Satiated (3d)`: gained upon expiry of `Recently Fed`. 
-
 #### Diet Complexity
 Based on the variety of food they ate last week:
-- `+ Complex Diet` : ate at least one full meal last week
-- `+ Simple Diet` : ate at least one snack but no full meal last week
-- `- Survivalist Diet` : did not eat a snack or a full meal last week
+- `+ Full Meal (7d)`: acquired once they eat a meal. Duration refreshes upon eating another meal while this is active.
+- `+ Snack (3d)` : acquired once they eat a snack.
+- `- ` : did not eat a snack or a full meal last week.
 
-Based on the flavor of food they ate last week:
-- `+ Enjoyable Flavors`: ate more portions with flavors that they liked than they disliked
--  `- Unenjoyable Flavors`: ate more portions with flavors that they disliked than they liked.
+Based on the flavor of food they ate today:
+- `+ Good Taste (1d)`: ate a portion whose flavor they liked.
+-  `- Bad Taste (1d)`: ate a portion whose flavor they disliked.
 #### Groomed
 Based on whether or not they were groomed last week:
 - `+ Groomed`: they were groomed at least once last week

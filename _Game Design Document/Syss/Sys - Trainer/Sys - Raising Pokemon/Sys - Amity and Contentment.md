@@ -26,7 +26,8 @@ Consider the following optional actions that might provide bonuses:
 - Feed each of them more than their minimum portions.
 - Grooming them.
 
-
+## Friendship
+Friendship goes from 0 to 255, as 
 
 # Balance
 %% Progression calculations, level scaling, probabilities. For smaller systems, a table is enough. %%

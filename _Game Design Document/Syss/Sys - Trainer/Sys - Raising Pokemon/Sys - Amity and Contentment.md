@@ -66,7 +66,7 @@ Based on their Contentment last week:
 ### Proposal 2 - Daily Model
 Contentment is evaluated daily. At the start of each day, _some_ Contentment modifiers expire depending on their expiry dates and _some_ new modifiers are gained. The Pokemon's Contentment for the current day is derived from those buffs.
 #### Portions
-- `+ Recently Fed (4d)`: gained upon eating a portion. If already present, it gains a stack. Its expiry date is extended by the number of days necessary.
+- `+ Recently Fed (4d)`: gained upon eating a portion. When more than one is gained it is presented as a single modifier with several stacks, but each one's expiry is tracked differently. 
 
 If we want to control pacing, we could add a negative modifier if they are fed while the duration of `Recently Fed` is above a certain threshold, depending on how much we want to restrict it.
 - `- Overeating (?d)`: 
@@ -80,7 +80,7 @@ Based on the variety of food they ate last week:
 - `- Survivalist Diet` : did not eat a snack or a full meal last week
 
 Based on the flavor of food they ate today:
-- `+ Good Taste (1d)`: ate a portion whose flavor they liked.
+- `+ Good Taste (1d)`: ate a portion whose flavor they liked. Not mutually exclusive to `Bad Taste`
 -  `- Bad Taste (1d)`: ate a portion whose flavor they disliked.
 #### Groomed
 Based on whether or not they were groomed last week:

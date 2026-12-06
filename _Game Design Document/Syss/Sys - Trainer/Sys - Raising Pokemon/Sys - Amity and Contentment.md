@@ -46,13 +46,13 @@ If we want to control pacing, we could track what days the portions were fed, an
 
 #### Diet Complexity
 Based on the variety of food they ate last week:
-- `+ Full Meal` : ate at least one full meal last week
+- `+ Full Meal` : ate at least one meal last week
 - `+ Snack` : ate at least one snack last week
 - `- Survivalist Diet` : did not eat a snack or a full meal last week
 
 Based on the flavor of food they ate last week:
-- `+ Enjoyable Flavors`: ate more portions with flavors that they liked than they disliked
--  `- Unenjoyable Flavors`: ate more portions with flavors that they disliked than they liked.
+- `+ Good Taste`: ate more portions with flavors that they liked than they disliked
+-  `- Bad Taste`: ate more portions with flavors that they disliked than they liked.
 #### Groomed
 Based on whether or not they were groomed last week:
 - `+ Groomed`: they were groomed at least once last week
@@ -77,16 +77,16 @@ If we want to control pacing, we could add a negative modifier called:
 - `-- No Portions (1d)`: evaluated at the start of the day, and gained if they have no stacks of `Recently Fed`.  Immediately reevaluated upon eating a portion.
 #### Diet Complexity
 Based on the variety of food they ate last week:
-- `+ Full Meal (7d)`: gained once they eat a meal. Duration refreshes if this is acquired again while this is active.
-- `+ Snack (7d)` : gained once they eat a snack.
+- `+ Full Meal (7d)`: gained  upon eating a meal. Duration refreshes if this is acquired again while this is active.
+- `+ Snack (7d)` : gained upon eating a snack. Duration refreshes if this is acquired again while this is active.
 - `- Survivalist Diet (1d)` : gained at the start of the day if neither `Full Meal` or `Snack` are present.
 
 Based on the flavor of food they ate today:
-- `+ Good Taste (1d)`: ate a portion whose flavor they liked. Not mutually exclusive to `Bad Taste`
--  `- Bad Taste (1d)`: ate a portion whose flavor they disliked.
+- `+ Good Taste (1d)`: gained upon eating a portion whose flavor they liked. (NOT mutually exclusive with `Bad Taste`)
+-  `- Bad Taste (1d)`: gained upon eating a portion whose flavor they disliked.
 #### Groomed
 Based on whether or not they were groomed last week:
-- `+ Groomed`: they were groomed at least once last week
+- `+ Groomed (7d)`: gained upon grooming.
 
 #### Streak
 Based on their Contentment last week:

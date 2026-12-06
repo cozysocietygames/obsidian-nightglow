@@ -1,3 +1,4 @@
+#discuss 
 # Index
 %% Landmark
 %%
@@ -18,11 +19,15 @@ This new system intends to give players sufficient breathing room: the necessary
 # Behavior, Interface, Mechanics
 %%  How the system works, in technical language, as specific as possible. %%
 
-Consider a minimum necessary obligation of feeding a Pokemon:
-- Eat 5 portions of snacks once a week.
-Consider the following actions that would yield bonuses:
-- Ate recently ()
-- 
+Consider the minimum necessary obligation of raising a Pokemon to be:
+- Feed each of them 4 portions per week.
+Consider the following optional actions that might provide bonuses:
+- Feed each of them with a complex diet.
+- Feed each of them more than their minimum portions.
+- Grooming them.
+
+Raising 
+
 # Balance
 %% Progression calculations, level scaling, probabilities. For smaller systems, a table is enough. %%
 # Analytics

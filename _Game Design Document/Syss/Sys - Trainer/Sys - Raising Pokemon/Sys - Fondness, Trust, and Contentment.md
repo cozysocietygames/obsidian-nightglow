@@ -107,7 +107,9 @@ Based on their Contentment right before daily reset:
 - `+ Feeling Loved (1d)` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was positive before daily reset
 - `- Feeling Unloved (1d)` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was negative before daily reset
 #### Experiences
-* `- Devastating Loss` if Pokemon loses against a 
+* `- Devastating Loss` if Pokemon loses against an opponent significantly stronger than them.
+* `- Distressing Loss` if Pokemon loses against an opponent that isn't significantly stronger than them.
+* `-`
 # Balance
 %% Progression calculations, level scaling, probabilities. For smaller systems, a table is enough. %%
 # Analytics

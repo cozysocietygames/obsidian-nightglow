@@ -28,13 +28,15 @@ Consider the following optional actions that might supplement the care of a Poke
 
 ## Fondness
 Fondness is a measure of how much the Pokemon likes their Trainer. Thus, the moves Return and Frustration will depend on this value. 
+
+Thus, we can retain the maximum at 255. 
 ## Trust
 Trust is what determines whether or not a Pokemon will run away. `0 Trust` and `Max. Fondness` would mean they are very fond of the trainer but do not actually trust them with their life. `Max. Trust` and `0 Fondness` would mean they are not necessarily fond of their trainer but they trust that they can take care of them so they would not even dream of leaving.
 ### Proposed Model 1
 At the start of each day, a Pokemon has a chance of escaping based on their Amity.
 
 0 Amity - 100% escaping
-100 
+
 
 
 ## Contentment

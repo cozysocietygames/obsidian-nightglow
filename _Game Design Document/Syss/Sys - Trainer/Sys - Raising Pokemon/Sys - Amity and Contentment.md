@@ -7,7 +7,7 @@ Design a system that:
 * Feels more of a game than a chore
 * Simulates some scaling difficulty of raising more and more Pokemon at a time
 	 ![[Pasted image 20261031104352.png|287]]
-* Retains some properties of the old system such as Pokemon running away if they are not cared for well enough
+* Creates some consequences such as Pokemon running away if they are not cared for well enough
 * 
 # Overview
 %% A summary of how the system should behave once built. %%

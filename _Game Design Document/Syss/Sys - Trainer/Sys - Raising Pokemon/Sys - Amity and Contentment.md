@@ -28,10 +28,10 @@ Consider the following optional actions that might provide bonuses:
 
 ## Friendship
 Friendship goes from 0 to 255, and is the standard stat in Pokemon.
-
-
 ## Amity
 Amity 
+## Contentment
+
 
 # Balance
 %% Progression calculations, level scaling, probabilities. For smaller systems, a table is enough. %%

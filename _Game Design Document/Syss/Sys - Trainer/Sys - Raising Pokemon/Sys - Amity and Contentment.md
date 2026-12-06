@@ -4,7 +4,10 @@
 # Objectives
 %% What the team is trying to achieve by building this system. %%
 Design a system that:
-* Creates the illusion of 
+* Feels more of a game than a chore
+* Simulates some scaling difficulty of raising more and more Pokemon at a time
+ ![[Pasted image 20261031104352.png|287]]
+* 
 # Overview
 %% A summary of how the system should behave once built. %%
 # Behavior, Interface, Mechanics

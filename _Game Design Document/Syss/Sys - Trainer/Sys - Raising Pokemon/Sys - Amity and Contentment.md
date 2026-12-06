@@ -60,13 +60,11 @@ Based on their Contentment last week:
 
 
 ### Proposal 2 - Daily Model
-Contentment is evaluated daily. At the start of each day, _some_ Contentment modifiers expire and _some_ new modifiers are gained. The Pokemon's Contentment for the current day is derived from those buffs.
+Contentment is evaluated daily. At the start of each day, _some_ Contentment modifiers expire depending on their expiry dates and _some_ new modifiers are gained. The Pokemon's Contentment for the current day is derived from those buffs.
 #### Portions
-Based on the number `p` of portions they had last week:
-- `+ Had a portion`: `p > minprtn`
-- `+  Sufficient Portions`:  `p = minprtn`
-- `-  Few portions`: `0 < p < minprtn` 
-- `-- No portions`: `p = 0` 
+Based on :
+- `+ Recently Fed (4d)`: gained upon eating `minprtn/2` in a day. Duration does not renew when fed again. Upon expiry, this modifier transforms into `Satiated`.
+- `+ Satiated (3d)`: gained upon expiry of `Recently Fed`. 
 
 #### Diet Complexity
 Based on the variety of food they ate last week:

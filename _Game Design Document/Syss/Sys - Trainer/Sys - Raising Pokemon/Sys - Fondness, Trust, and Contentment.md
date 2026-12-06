@@ -9,14 +9,12 @@ Design a system that:
 * Simulates some scaling difficulty of raising more and more Pokemon at a time
 	 ![[Pasted image 20261031104352.png|287]]
 * Creates some consequences such as Pokemon running away if they are not cared for well enough.
-* Addresses the following problems:
-	* The old system assigned Amity which decreased every time a Pokemon fainted, and increased every time they leveled up. This creates an aversion to letting your Pokemon faint, and is effectively unforgiving, because fainting *is* a common possibility, and loss *should* be a natural part of growth. Meanwhile, leveling up only gets harder the higher their current level, which means significantly less chances for them to increase their Amity.
-		* This in turn gave greater value to Amity-increasing items like: Amity Candies, Amity Cake Slices, and Amity Whole Cakes.
-	* 
 # Overview
 %% A summary of how the system should behave once built. %%
 
-The old system used a single stat (Amity) to determine a Pokemon's likelihood of running away: for every number it went below 20, it became more likely for it to run away.
+* The old system assigned Amity which decreased every time a Pokemon fainted, and increased every time they leveled up. If it ever went below 20, every time you visited the map it would perform an RNG check to make the Pokemon run away.
+* This created an aversion to letting your Pokemon faint, which isn't necessarily against our goals? But it's effectively unforgiving, because fainting *is* a common possibility, and loss *should* be a natural part of growth. Meanwhile, leveling up only gets harder the higher their current level, which means significantly less chances for them to increase their Amity.
+		* This in turn gave greater value to Amity-increasing items like: Amity Candies, Amity Cake Slices, and Amity Whole Cakes.
 
 This new system intends to give players sufficient breathing room: the necessary parts (obligations) of raising a Pokemon should be low-frequency repeated tasks, while the only high-frequency tasks should be optional, but extra rewarding. Essentially, the design should revolve around Positive Reinforcement.
 
@@ -104,11 +102,12 @@ Based on the flavor of food they ate today:
 #### Groomed
 Based on whether or not they were groomed last week:
 - `+ Groomed (7d)`: gained upon grooming.
-
 #### Streak
 Based on their Contentment right before daily reset:
 - `+ Feeling Loved (1d)` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was positive before daily reset
 - `- Feeling Unloved (1d)` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was negative before daily reset
+#### Experiences
+* `- Devastating Loss` if Pokemon loses against a 
 # Balance
 %% Progression calculations, level scaling, probabilities. For smaller systems, a table is enough. %%
 # Analytics

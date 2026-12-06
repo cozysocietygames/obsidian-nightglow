@@ -42,7 +42,7 @@ A Pokemon's desire to escape is directly related to their Trust.
 | `11 <= Trust <= 20`  | `DesireToEscape = 2`     |
 | `21 <= Trust <= 100` | `DesireToEscape = 0`<br> |
 
-An attempt to escape will be made upon certain conditions being triggered. (Start of each day? First time you explore each day?)
+An attempt to escape will be made upon certain conditions being triggered. (Start of each day? First time you explore each day?) The chance that they do escape is equal to `DesireToEscape` %. 
 ## Contentment
 ### Proposed Model 1 - Weekly Model
 Contentment is evaluated weekly. At the start of each week, all Contentment modifiers expire and they gain new modifiers based on activity last week. The Pokemon's Contentment for the current week is derived from the sum total of those modifiers.

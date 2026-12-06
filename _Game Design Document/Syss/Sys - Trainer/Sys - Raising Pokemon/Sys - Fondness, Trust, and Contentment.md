@@ -33,9 +33,14 @@ Thus, we can retain the maximum at 255.
 ## Trust
 Trust is what determines whether or not a Pokemon will run away. `0 Trust` and `Max. Fondness` would mean they are very fond of the trainer but do not actually trust them with their life. `Max. Trust` and `0 Fondness` would mean they are not necessarily fond of their trainer but they trust that they can take care of them so they would not even dream of leaving.
 ### Proposed Model 1
-At the start of each day, a Pokemon has a chance of escaping based on their Amity.
+A Pokemon's desire to escape is directly related to their Trust
 
-0 Amity - 100% escaping
+`Trust = 0` - `DesireToEscape = 100`
+`1 <= Trust <= 10` - `DesireToEscape = 10`
+`11 <= Trust <= 20` - `DesireToEscape = 2`
+`21 <= Trust <= 100` - `DesireToEscape = 0`
+
+`Trust` - 0% chance of escaping
 
 
 

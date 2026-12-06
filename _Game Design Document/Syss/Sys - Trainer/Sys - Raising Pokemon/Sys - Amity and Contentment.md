@@ -6,10 +6,12 @@
 Design a system that:
 * Feels more of a game than a chore
 * Simulates some scaling difficulty of raising more and more Pokemon at a time
- ![[Pasted image 20261031104352.png|287]]
+	 ![[Pasted image 20261031104352.png|287]]
+* Retains some properties of the old system such as Pokemon running away if they are not cared for well enough
 * 
 # Overview
 %% A summary of how the system should behave once built. %%
+The old system used a single stat (Amity) to determine a Pokemon's likelihood of running away 
 # Behavior, Interface, Mechanics
 %%  How the system works, in technical language, as specific as possible. %%
 # Balance

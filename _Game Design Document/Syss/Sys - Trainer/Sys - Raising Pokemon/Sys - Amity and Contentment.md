@@ -11,7 +11,9 @@ Design a system that:
 * 
 # Overview
 %% A summary of how the system should behave once built. %%
-The old system used a single stat (Amity) to determine a Pokemon's likelihood of running away 
+The old system used a single stat (Amity) to determine a Pokemon's likelihood of running away: for every number it went below 20, it became more likely for it to run away.
+
+
 # Behavior, Interface, Mechanics
 %%  How the system works, in technical language, as specific as possible. %%
 # Balance

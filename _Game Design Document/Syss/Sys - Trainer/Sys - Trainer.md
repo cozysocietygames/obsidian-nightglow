@@ -3,8 +3,8 @@
 - **[[Sys - Collecting Pokemon]]**
 	- [[Sys - Team and Miniteams]]
 - **Sys - Raising Pokemon**
-	- [[Sys - Amity and Contentment]]
 	- [[Sys - Complimenting Pokemon]]
+	- [[Sys - Fondness, Trust, and Contentment]]
 
 %% End Landmark %%
 # Objectives

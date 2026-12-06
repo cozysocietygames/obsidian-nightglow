@@ -26,12 +26,19 @@ Consider the following optional actions that might supplement the care of a Poke
 - Feed each of them more than their minimum portions.
 - Grooming them.
 
-## Friendship
-Friendship goes from 0 to 255, and is the standard stat in Pokemon.
-## Amity
-Amity 
+## Fondness
+Fondness is a measure of how much the Pokemon likes their Trainer. Thus, the moves Return and Frustration will depend on this value. 
+## Trust
+Trust is what determines whether or not a Pokemon will run away. `0 Trust` and `Max. Fondness` would mean they are very fond of the trainer but do not actually trust them with their life. `Max. Trust` and `0 Fondness` would mean they are not necessarily fond of their trainer but they trust that they can take care of them so they would not even dream of leaving.
+### Proposed Model 1
+At the start of each day, a Pokemon has a chance of escaping based on their Amity.
+
+0 Amity - 100% escaping
+100 
+
+
 ## Contentment
-### Proposal 1 - Weekly Model
+### Proposed Model 1 - Weekly Model
 Contentment is evaluated weekly. At the start of each week, all Contentment modifiers expire and they gain new modifiers based on activity last week. The Pokemon's Contentment for the current week is derived from the sum total of those modifiers.
 #### Portions
 Based on the number `p` of portions they had last week:
@@ -59,11 +66,11 @@ Based on whether or not they were groomed last week:
 
 #### Streak
 Based on their Contentment last week:
-- `+ Feeling Loved` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was positive last week
-- `- Feeling Unloved` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was negative last week
+- `+ Feeling Loved` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was positive last week
+- `- Feeling Unloved` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was negative last week
 
 
-### Proposal 2 - Daily Model
+### Proposed Model 2 - Daily Model
 Contentment is evaluated daily. At the start of each day, _some_ Contentment modifiers expire depending on their expiry dates and _some_ new modifiers are gained. The Pokemon's Contentment for the current day is derived from those buffs.
 #### Portions
 - `Recently Fed (7d)`: gained upon eating a portion. When more than one is gained it is presented as a single modifier with several stacks: each one's expiry is tracked differently. 
@@ -90,10 +97,8 @@ Based on whether or not they were groomed last week:
 
 #### Streak
 Based on their Contentment right before daily reset:
-- `+ Feeling Loved` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was positive before daily reset
-- `- Feeling Unloved` if net [[Sys - Amity and Contentment#Contentment|Contentment]] was negative before daily reset
-
-
+- `+ Feeling Loved (1d)` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was positive before daily reset
+- `- Feeling Unloved (1d)` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was negative before daily reset
 # Balance
 %% Progression calculations, level scaling, probabilities. For smaller systems, a table is enough. %%
 # Analytics

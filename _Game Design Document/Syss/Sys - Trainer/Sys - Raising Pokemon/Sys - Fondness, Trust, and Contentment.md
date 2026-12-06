@@ -35,12 +35,12 @@ Trust is what determines whether or not a Pokemon will run away. `0 Trust` and `
 ### Proposed Model 1
 A Pokemon's desire to escape is directly related to their Trust
 
+
 `Trust = 0` - `DesireToEscape = 100`
 `1 <= Trust <= 10` - `DesireToEscape = 10`
 `11 <= Trust <= 20` - `DesireToEscape = 2`
 `21 <= Trust <= 100` - `DesireToEscape = 0`
 
-`Trust` - 0% chance of escaping
 
 
 

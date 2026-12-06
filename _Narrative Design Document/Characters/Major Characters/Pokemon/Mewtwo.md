@@ -46,17 +46,6 @@ entity_type: pokemon
 
 # Relationships
 %%
-```dataviewjs
-const { GameDate, DateSorter } = await cJS();
-
-const groups = dv.current().file.lists
-.where(l => l.met)
-.sort(DateSorter, "desc")
-.groupBy(l => l.outlinks[0]);
-
-dv.table(["Character", "Met", "Date"], groups.map(
-g => [ dv.current().file.name, g.rows.map(x => x.met), g.rows.map(x => GameDate.catastrophe_epoch_format(dv, x.year, x.month, x.day)) ]));
-```
 
 
 # Other Details

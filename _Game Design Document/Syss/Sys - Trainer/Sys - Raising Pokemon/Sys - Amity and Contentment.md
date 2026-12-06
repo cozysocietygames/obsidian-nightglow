@@ -71,10 +71,10 @@ Contentment is evaluated daily. At the start of each day, _some_ Contentment mod
 If we want to control pacing, we could add a negative modifier called:
 - `- Overeating (1d)` : gained upon eating a portion while the largest remaining duration of `Recently Fed` is greater than a certain threshold, depending on how much we want to restrict it.
 
-- `++ Satisfying Portions (1d)`: gained at the start of the day if they have more stacks of `Recently Fed` than `minprtn` (and if `Overeating` isn't present). Immediately gets lost if `Overeating` is triggered.
-- `+ Enough Portions (1d)`: gained at the start of the day if they have stacks of `Recently Fed` equal to `minprtn` (and if `Overeating` isn't present). Immediately gets lost if `Overeating` is triggered.
-- `- Few Portions (1d)`: gained at the start of the day if they have less stacks of `Recently Fed` than `minprtn` Immediately reevaluated upon eating a portion.
-- `-- No Portions (1d)`: gained at the start of the day if they have no stacks of `Recently Fed`.  Immediately reevaluated upon eating a portion.
+- `++ Satisfying Portions (1d)`: evaluated at the start of the day, and gained if they have more stacks of `Recently Fed` than `minprtn` (and if `Overeating` isn't present). Immediately reevaluated upon eating a portion.
+- `+ Enough Portions (1d)`: evaluated at the start of the day, and gained if they have stacks of `Recently Fed` equal to `minprtn` (and if `Overeating` isn't present). Immediately reevaluated upon eating a portion.
+- `- Few Portions (1d)`: evaluated at the start of the day, and gained if they have less stacks of `Recently Fed` than `minprtn` Immediately reevaluated upon eating a portion.
+- `-- No Portions (1d)`: evaluated at the start of the day, and gained if they have no stacks of `Recently Fed`.  Immediately reevaluated upon eating a portion.
 #### Diet Complexity
 Based on the variety of food they ate last week:
 - `+ Full Meal (7d)`: gained once they eat a meal. Duration refreshes if this is acquired again while this is active.

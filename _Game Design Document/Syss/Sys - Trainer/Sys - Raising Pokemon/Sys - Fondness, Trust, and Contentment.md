@@ -77,7 +77,9 @@ Based on their Contentment last week:
 - `+ Feeling Loved` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was positive last week
 - `- Feeling Unloved` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was negative last week
 
-
+#### Experiences
+* `- Devastating Loss` if Pokemon lost against an opponent significantly stronger than them last week.
+* `- Distressing Loss` if Pokemon lost against an opponent that isn't significantly stronger than them last week.
 ### Proposed Model 2 - Daily Model
 Contentment is evaluated daily. At the start of each day, _some_ Contentment modifiers expire depending on their expiry dates and _some_ new modifiers are gained. The Pokemon's Contentment for the current day is derived from those buffs.
 #### Portions
@@ -107,9 +109,8 @@ Based on their Contentment right before daily reset:
 - `+ Feeling Loved (1d)` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was positive before daily reset
 - `- Feeling Unloved (1d)` if net [[Sys - Fondness, Trust, and Contentment#Contentment|Contentment]] was negative before daily reset
 #### Experiences
-* `- Devastating Loss` if Pokemon loses against an opponent significantly stronger than them.
-* `- Distressing Loss` if Pokemon loses against an opponent that isn't significantly stronger than them.
-* `-`
+* `- Devastating Loss (3d)` if Pokemon loses against an opponent significantly stronger than them.
+* `- Distressing Loss (1d)` if Pokemon loses against an opponent that isn't significantly stronger than them.
 # Balance
 %% Progression calculations, level scaling, probabilities. For smaller systems, a table is enough. %%
 # Analytics

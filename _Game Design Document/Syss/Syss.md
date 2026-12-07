@@ -17,6 +17,9 @@
 		- [[Sys - Checks and Balances]]
 		- [[System - Actions and Responsibilities]]
 	- **[[Sys - Gyms]]**
+- **Sys - Legendary Pokemon**
+	- **Sys - Affinity**
+		- [[Affinity]]
 - **Sys - Maps**
 	- **Subsys - Exploration**
 		- [[Sys - Exploration]]

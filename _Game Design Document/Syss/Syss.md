@@ -24,6 +24,7 @@
 		- **[[Sys - Buildings]]**
 	- [[Subsys - Map]]
 - **[[Sys - Occupations]]**
+	- **Subsys - Occupation Projects**
 	- **Subsys - Working**
 		- **[[Subsys - Services]]**
 			- [[Subsys - Healing]]

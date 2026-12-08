@@ -13,7 +13,7 @@ Design a system that:
 %% A summary of how the system should behave once built. %%
 
 * The old system assigned Amity which decreased every time a Pokemon fainted, and increased every time they leveled up. If it ever went below 20, every time you visited the map it would perform an RNG check to make the Pokemon run away.
-* This created an aversion to letting your Pokemon faint, which isn't necessarily against our goals? But it's effectively unforgiving, because fainting *is* a common possibility, and loss *should* be a natural part of growth. Meanwhile, leveling up only gets harder the higher their current level, which means significantly less chances for them to increase their Amity.
+* This created an aversion to letting your Pokemon faint, which isn't necessarily against our goals? But it's effectively very unforgiving, because fainting *is* a common possibility, and loss *should* be a natural part of growth. Meanwhile, leveling up only gets harder the higher their current level, which means significantly less chances for them to increase their Amity.
 		* This in turn gave greater value to Amity-increasing items like: Amity Candies, Amity Cake Slices, and Amity Whole Cakes.
 
 This new system intends to give players sufficient breathing room: the necessary parts (obligations) of raising a Pokemon should be low-frequency repeated tasks, while the only high-frequency tasks should be optional, but extra rewarding. Essentially, the design should revolve around Positive Reinforcement.
@@ -35,16 +35,18 @@ Thus, we can retain the maximum at 255.
 ## Trust
 Trust is what determines whether or not a Pokemon will run away. `0 Trust` and `Max. Fondness` would mean they are very fond of the trainer but do not trust them with their life at all. `Max. Trust` and `0 Fondness` would mean they are not necessarily fond of their trainer but they trust that they can take care of them so they have no real desire to leave.
 ### Proposed Model 1
+Trust decreases when a Pokemon faints while 
+
 A Pokemon's desire to escape is directly related to their Trust.
 
 | Trust                | Desire To Escape         |
 | -------------------- | ------------------------ |
 | `Trust = 0`          | `DesireToEscape = 100`   |
-| `1 <= Trust <= 10`   | `DesireToEscape = 10`    |
-| `11 <= Trust <= 20`  | `DesireToEscape = 2`     |
-| `21 <= Trust <= 100` | `DesireToEscape = 0`<br> |
+| `1 <= Trust <= 9`    | `DesireToEscape = 10`    |
+| `10 <= Trust <= 19`  | `DesireToEscape = 2`     |
+| `20 <= Trust <= 100` | `DesireToEscape = 0`<br> |
 
-An attempt to escape will be made upon certain conditions being triggered. (Start of each day? First time you explore each day?) The chance that they do escape is equal to `DesireToEscape` %. 
+An attempt to escape will be made upon certain conditions being triggered. (Start of each day? First time you explore each day?) The chance that they do escape is equal to `DesireToEscape %` . 
 ## Contentment
 ### Proposed Model 1 - Weekly Model
 Contentment is evaluated weekly. At the start of each week, all Contentment modifiers expire and they gain new modifiers based on activity last week. The Pokemon's Contentment for the current week is derived from the sum total of those modifiers.
@@ -61,8 +63,8 @@ If we want to control pacing, we could track what days the portions were fed, an
 
 #### Diet Complexity
 Based on the variety of food they ate last week:
-- `+ Full Meal` : ate at least one meal last week
-- `+ Snack` : ate at least one snack last week
+- `+ Had a Meal` : ate at least one meal last week
+- `+ Had a Snack` : ate at least one snack last week
 - `- Survivalist Diet` : did not eat a snack or a full meal last week
 
 Based on the flavor of food they ate last week:
@@ -94,8 +96,8 @@ If we want to control pacing, we could add a negative modifier called:
 - `-- No Portions (1d)`: evaluated at the start of the day, and gained if they have no stacks of `Recently Fed`.  Immediately reevaluated upon eating a portion.
 #### Diet Complexity
 Based on the variety of food they ate last week:
-- `+ Full Meal (7d)`: gained  upon eating a meal. Duration refreshes if this is acquired again while this is active.
-- `+ Snack (7d)` : gained upon eating a snack. Duration refreshes if this is acquired again while this is active.
+- `+ Had a Meal (7d)`: gained  upon eating a meal. Duration refreshes if this is acquired again while this is active.
+- `+ Had a Snack (7d)` : gained upon eating a snack. Duration refreshes if this is acquired again while this is active.
 - `- Survivalist Diet (1d)` : gained at the start of the day if neither `Full Meal` or `Snack` are present.
 
 Based on the flavor of food they ate today:

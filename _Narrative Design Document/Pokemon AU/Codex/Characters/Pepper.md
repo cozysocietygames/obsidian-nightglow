@@ -11,7 +11,7 @@ entityId: 63ae91dc-c92a-4488-9645-7c6097999a3b
 relations:
   - category: family
     type: parent
-    target: PeppersDad
+    target: Pepper's Dad
     targetId: 5a17e13b-7d83-4b12-89b3-2bf53c67e009
     targetType: character
     relationId: 4bb68b41-5197-4296-acd5-3a5276d2660e

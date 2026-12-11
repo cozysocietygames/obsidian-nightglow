@@ -7,13 +7,13 @@ sequence: 7
 pov: "[[Mewtwo]]"
 characters:
   - "[[Mewtwo]]"
-  - "[[PeppersDad]]"
-  - "[[PeppersMom]]"
+  - "[[Pepper's Dad]]"
+  - "[[Pepper's Mom]]"
 status: idea
 wordcount: 21
 charcount: 126
 created: 2026-11-24
-modified: 2026-11-24
+modified: 2026-12-11
 act: 0
 storyDate: 2021-01-01
 tags:

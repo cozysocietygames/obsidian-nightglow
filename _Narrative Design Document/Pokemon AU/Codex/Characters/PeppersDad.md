@@ -1,12 +1,12 @@
 ---
 type: character
-name: PeppersDad
+name: Pepper's Dad
 created: 2026-11-24
 modified: 2026-12-11
 universalFields:
   uf_mwudcap4_8dzt7: Human
 species: Human
-occupation: Velvet's Second-in-Command
+occupation: Velvet's Charismatic Head
 entityId: 5a17e13b-7d83-4b12-89b3-2bf53c67e009
 relations:
   - category: family
@@ -19,7 +19,7 @@ relations:
     twoWay: false
   - category: romantic
     type: spouse
-    target: PeppersMom
+    target: Pepper's Mom
     targetId: 3bde4d35-d1b8-4014-a91a-16cfdda960e7
     targetType: character
     relationId: 7a525821-6e44-411f-82cd-15d7d265f23e

@@ -2,7 +2,7 @@
 type: character
 name: PeppersDad
 created: 2026-11-24
-modified: 2026-11-24
+modified: 2026-12-11
 universalFields:
   uf_mwudcap4_8dzt7: Human
 species: Human
@@ -24,5 +24,13 @@ relations:
     targetType: character
     relationId: 7a525821-6e44-411f-82cd-15d7d265f23e
     inverseType: spouse
+  - category: family
+    type: parent
+    target: Pepper's Sister
+    targetId: 7217a724-9c28-4ca6-90a4-c04c42352168
+    targetType: character
+    relationId: 7cb9ac9c-84e7-410a-b203-2fab6981f094
+    inverseType: parent
 role: Supporting
+caseSensitive: false
 ---

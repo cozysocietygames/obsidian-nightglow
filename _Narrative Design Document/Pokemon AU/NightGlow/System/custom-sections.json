@@ -9,17 +9,28 @@
       {
         "id": "character-1797000570603-80759ka67xb",
         "name": "Main",
-        "entryPaths": []
+        "entryPaths": [
+          "_Narrative Design Document/Pokemon AU/Codex/Characters/Player Character.md",
+          "_Narrative Design Document/Pokemon AU/Codex/Characters/Pepper.md",
+          "_Narrative Design Document/Pokemon AU/Codex/Characters/Sand.md"
+        ]
       },
       {
         "id": "character-1797000579845-6vyzovl8w0i",
         "name": "Supporting",
-        "entryPaths": []
+        "entryPaths": [
+          "_Narrative Design Document/Pokemon AU/Codex/Characters/Mewtwo.md",
+          "_Narrative Design Document/Pokemon AU/Codex/Characters/PeppersDad.md",
+          "_Narrative Design Document/Pokemon AU/Codex/Characters/PeppersMom.md"
+        ]
       },
       {
         "id": "character-1797000583191-nmrgb4ck3b",
         "name": "Other",
-        "entryPaths": []
+        "entryPaths": [
+          "_Narrative Design Document/Pokemon AU/Codex/Characters/Giovanni.md",
+          "_Narrative Design Document/Pokemon AU/Codex/Characters/Fern.md"
+        ]
       }
     ],
     "location": [],

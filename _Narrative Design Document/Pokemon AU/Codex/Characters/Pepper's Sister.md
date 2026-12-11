@@ -26,4 +26,5 @@ relations:
 universalFields:
   uf_mwudcap4_8dzt7: Human
 species: Human
+role: Catalyst
 ---

@@ -5,7 +5,23 @@
     "lore": []
   },
   "codexVisualGroups": {
-    "character": [],
+    "character": [
+      {
+        "id": "character-1797000570603-80759ka67xb",
+        "name": "Main",
+        "entryPaths": []
+      },
+      {
+        "id": "character-1797000579845-6vyzovl8w0i",
+        "name": "Supporting",
+        "entryPaths": []
+      },
+      {
+        "id": "character-1797000583191-nmrgb4ck3b",
+        "name": "Other",
+        "entryPaths": []
+      }
+    ],
     "location": [],
     "items": [],
     "lore": []

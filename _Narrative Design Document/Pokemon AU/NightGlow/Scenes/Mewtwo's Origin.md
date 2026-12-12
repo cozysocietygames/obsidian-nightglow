@@ -20,6 +20,7 @@ timeline_mode: mythic
 timeline_strand: mewtwo-life-strand
 pov: "[[Mewtwo]]"
 act: -1
+chapter: 1
 ---
 - Mewtwo is born through a cloning experiment of Dr. Fuji, funded by Team Rocket.
 - They are cloned through a fossilized eyelash of Mew.

@@ -3,7 +3,7 @@ type: scene
 title: Pepper's Parents argue with Mewtwo
 id: 4a798f46-21bc-4cb8-9a5c-ea5b568d81ba
 chapter: 1
-sequence: 8
+sequence: 9
 pov: "[[Mewtwo]]"
 characters:
   - "[[Mewtwo]]"

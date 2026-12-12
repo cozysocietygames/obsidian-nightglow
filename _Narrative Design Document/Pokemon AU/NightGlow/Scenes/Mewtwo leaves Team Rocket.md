@@ -19,5 +19,6 @@ timeline_mode: mythic
 timeline_strand: mewtwo-life-strand
 pov: "[[Mewtwo]]"
 act: -1
+chapter: 1
 ---
 - Mewtwo decides to leave Team Rocket to become the master of their own powers and their own life.

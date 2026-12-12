@@ -3,7 +3,7 @@ type: scene
 title: Pepper's Parents complete the Control Technology
 id: 9f058fd2-7ae2-4157-a321-5f88777983ff
 chapter: 1
-sequence: 9
+sequence: 10
 status: idea
 wordcount: 0
 charcount: 0

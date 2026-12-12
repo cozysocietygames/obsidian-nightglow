@@ -3,8 +3,8 @@ type: scene
 title: Pepper's Sister's Sacrifice
 id: 7b652f7c-428b-4dd1-bf08-021ab9d64933
 chapter: 1
-sequence: 6
-pov: "[[Pepper's Sister]]"
+sequence: 7
+pov: "[[Pepper]]"
 characters:
   - "[[Pepper]]"
   - "[[Pepper's Sister]]"

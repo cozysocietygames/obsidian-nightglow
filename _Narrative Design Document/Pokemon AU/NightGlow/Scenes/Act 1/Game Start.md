@@ -4,7 +4,7 @@ title: Game Start
 id: ae4111ff-b82c-48d0-bfde-dcacdf58fc85
 act: 1
 chapter: 1
-sequence: 5
+sequence: 6
 pov: "[[Player Character]]"
 characters:
   - "[[Player Character]]"

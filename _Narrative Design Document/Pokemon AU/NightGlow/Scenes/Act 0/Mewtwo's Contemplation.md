@@ -3,7 +3,7 @@ type: scene
 title: Mewtwo's Contemplation
 id: 533137cf-4743-4a0c-86ba-630cee471757
 chapter: 1
-sequence: 7
+sequence: 8
 pov: "[[Mewtwo]]"
 status: idea
 wordcount: 0

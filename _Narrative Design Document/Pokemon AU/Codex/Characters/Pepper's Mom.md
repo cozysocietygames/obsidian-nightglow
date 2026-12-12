@@ -19,4 +19,5 @@ relations:
     targetType: character
     relationId: 8666804a-b180-46fc-a06a-4755e5c6755c
     twoWay: false
+role: Supporting
 ---

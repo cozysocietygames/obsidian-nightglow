@@ -2,7 +2,7 @@
 type: character
 name: Pepper
 created: 2026-11-24
-modified: 2026-12-11
+modified: 2026-12-12
 occupation: Trainer
 age: "10"
 internalMotivation: Prodigy
@@ -12,7 +12,7 @@ relations:
   - category: family
     type: parent
     target: Pepper's Dad
-    targetId: 5a17e13b-7d83-4b12-89b3-2bf53c67e009
+    targetId: ce4b69d3-c369-4a62-9b75-bef22de856ae
     targetType: character
     relationId: 4bb68b41-5197-4296-acd5-3a5276d2660e
     twoWay: false
@@ -37,6 +37,13 @@ relations:
     targetType: character
     relationId: 8864833e-810e-4ae9-ab46-a0a108151fa2
     inverseType: sibling
+  - category: family
+    type: parent
+    target: Pepper's Mom
+    targetId: f27a1abe-9965-4e3d-8ae4-7bf359061b44
+    targetType: character
+    relationId: fcd01f56-d699-435a-8300-2f65df0a8aed
+    twoWay: false
 universalFields:
   uf_mwudcap4_8dzt7: Human
 species: Human

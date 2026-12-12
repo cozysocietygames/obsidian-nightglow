@@ -2,16 +2,20 @@
   "writingTrackerData": {
     "history": {
       "2026-11-24": 181,
-      "2026-12-12": 13
+      "2026-12-12": 15
     },
     "revisionHistory": {
       "2026-11-24": 525,
-      "2026-12-12": 13
+      "2026-12-12": 69
     },
     "changeHistory": {
       "2026-11-24": {
         "added": 42,
         "deleted": 6
+      },
+      "2026-12-12": {
+        "added": 34,
+        "deleted": 32
       }
     },
     "projectDeadlineIncludeWeekends": false,

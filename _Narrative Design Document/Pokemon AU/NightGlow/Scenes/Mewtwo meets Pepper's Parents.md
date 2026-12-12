@@ -20,4 +20,4 @@ timeline_mode: mythic
 act: -1
 ---
 
-- Mewtwo meets PeppersDad and PeppersMom and is hesitant to become friends with them, but eventually becomes close to them and their family, children and all.
+- Mewtwo meets Pepper's Dad and Pepper's Mom and is hesitant to become friends with them, but eventually becomes close to them and their family, children and all.

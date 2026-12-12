@@ -1,49 +1,49 @@
 {
   "corkboardPositions": {
-    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 10/Pepper's Sister's Sacrifice.md": {
-      "x": 0,
-      "y": 230,
-      "z": 6
-    },
-    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 0/Mewtwo's Contemplation.md": {
-      "x": 320,
-      "y": 230,
-      "z": 7
-    },
-    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 0/Catastrophe.md": {
-      "x": 960,
-      "y": 0,
-      "z": 5
-    },
-    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 0/Pepper's Parents argue with Mewtwo.md": {
-      "x": 640,
-      "y": 230,
-      "z": 8
-    },
-    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 0/Pepper's Parents complete the Control Technology.md": {
-      "x": 960,
-      "y": 230,
-      "z": 9
-    },
-    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 1/Game Start.md": {
-      "x": 960,
-      "y": 0,
-      "z": 4
-    },
-    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Mewtwo's Origin.md": {
+    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/00-01 Mewtwo's Origin.md": {
       "x": 0,
       "y": 0,
       "z": 1
     },
-    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Mewtwo leaves Team Rocket.md": {
+    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/00-02 Mewtwo leaves Team Rocket.md": {
       "x": 320,
       "y": 0,
       "z": 2
     },
-    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Mewtwo meets Pepper's Parents.md": {
+    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/00-02 Mewtwo meets Pepper's Parents.md": {
       "x": 640,
       "y": 0,
       "z": 3
+    },
+    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 0/00-01 Catastrophe.md": {
+      "x": 960,
+      "y": 0,
+      "z": 5
+    },
+    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 1/01-01 Game Start.md": {
+      "x": 960,
+      "y": 0,
+      "z": 4
+    },
+    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 10/10-06 Pepper's Sister's Sacrifice.md": {
+      "x": 0,
+      "y": 230,
+      "z": 6
+    },
+    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 0/00-06 Mewtwo's Contemplation.md": {
+      "x": 320,
+      "y": 230,
+      "z": 7
+    },
+    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 0/00-07 Pepper's Parents argue with Mewtwo.md": {
+      "x": 640,
+      "y": 230,
+      "z": 8
+    },
+    "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Act 0/00-08 Pepper's Parents complete the Control Technology.md": {
+      "x": 960,
+      "y": 230,
+      "z": 9
     }
   }
 }

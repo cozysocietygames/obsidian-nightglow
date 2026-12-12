@@ -48,4 +48,5 @@ universalFields:
   uf_mwudcap4_8dzt7: Human
 species: Human
 caseSensitive: false
+excludeTerms: Pepper's Parents, Pepper's Mom, Pepper's Dad, Pepper's Sister
 ---

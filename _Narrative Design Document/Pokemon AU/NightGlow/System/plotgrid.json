@@ -3,7 +3,7 @@
     {
       "id": "r-mwuocn5z-b68ifg",
       "label": "A-1 · Mewtwo is Born",
-      "height": 80,
+      "height": 173,
       "bgColor": "",
       "sourceType": "auto",
       "sourceId": "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/00-01 Mewtwo's Origin.md"
@@ -11,7 +11,7 @@
     {
       "id": "r-mwuocn5z-p027ml",
       "label": "A-1 · Mewtwo leaves Team Rocket",
-      "height": 80,
+      "height": 132,
       "bgColor": "",
       "sourceType": "auto",
       "sourceId": "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/00-02 Mewtwo leaves Team Rocket.md"
@@ -111,7 +111,8 @@
       "bold": false,
       "italic": false,
       "align": "center",
-      "linkedSceneId": "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Mewtwo's Origin.md"
+      "linkedSceneId": "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Mewtwo's Origin.md",
+      "manualContent": true
     },
     "r-mwuocn5z-p027ml-c-mwuocn5z-vr37m0": {
       "id": "r-mwuocn5z-p027ml-c-mwuocn5z-vr37m0",
@@ -121,7 +122,8 @@
       "bold": false,
       "italic": false,
       "align": "center",
-      "linkedSceneId": "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Mewtwo leaves Team Rocket.md"
+      "linkedSceneId": "_Narrative Design Document/Pokemon AU/NightGlow/Scenes/Mewtwo leaves Team Rocket.md",
+      "manualContent": true
     },
     "r-mwuocn5z-38s2a6-c-mwuocn5z-vr37m0": {
       "id": "r-mwuocn5z-38s2a6-c-mwuocn5z-vr37m0",

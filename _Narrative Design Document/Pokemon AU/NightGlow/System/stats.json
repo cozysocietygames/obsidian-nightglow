@@ -6,7 +6,7 @@
     },
     "revisionHistory": {
       "2026-11-24": 525,
-      "2026-12-12": 541
+      "2026-12-12": 1821
     },
     "changeHistory": {
       "2026-11-24": {
@@ -14,8 +14,8 @@
         "deleted": 6
       },
       "2026-12-12": {
-        "added": 472,
-        "deleted": 53
+        "added": 1114,
+        "deleted": 695
       }
     },
     "projectDeadlineIncludeWeekends": false,

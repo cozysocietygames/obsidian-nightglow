@@ -18,5 +18,4 @@ modified: 2026-12-12
 timeline_mode: mythic
 act: -1
 ---
-
-Mewtwo meets Arceus, and understands that there are powers far greater than him.
+ - Mewtwo meets Arceus, and understands that there are powers far greater than him.

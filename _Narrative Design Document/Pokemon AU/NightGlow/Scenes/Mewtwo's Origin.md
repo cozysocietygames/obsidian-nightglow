@@ -25,3 +25,4 @@ chapter: 1
 - Mewtwo is born through a cloning experiment of Dr. Fuji, funded by Team Rocket.
 - They are cloned through a fossilized eyelash of Mew.
 - Team Rocket begins to use them for nefarious deeds.
+	- Giovanni attempts to "help" Mewtwo harness their own power, but Mewtwo eventually realizes that Giovanni only wants to control them, and cuts ties.

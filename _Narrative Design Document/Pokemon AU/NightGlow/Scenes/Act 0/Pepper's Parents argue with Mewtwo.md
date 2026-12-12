@@ -20,4 +20,4 @@ tags:
   - mewtwo-life
 chronologicalOrder: 7
 ---
-Mewtwo had a falling out with the parents because the parents wanted to clone legendaries and take control of them themselves.
+- Mewtwo had a falling out with the parents because the parents wanted to clone legendaries and take control of them themselves.

@@ -16,7 +16,7 @@ created: 2026-11-24
 modified: 2026-12-12
 chronologicalOrder: 5
 timeline_strand: mewtwo-life-strand
-timeline_mode: flashback
+timeline_mode: mythic
 act: -1
 ---
 

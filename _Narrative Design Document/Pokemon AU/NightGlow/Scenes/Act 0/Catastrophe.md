@@ -1,6 +1,6 @@
 ---
 type: scene
-title: Catastrophe Strikes
+title: Catastrophe
 id: 1ed3610c-6788-4ce5-8702-48dddb66f75e
 act: 0
 chapter: 1
@@ -11,7 +11,7 @@ tags:
 wordcount: 92
 charcount: 548
 created: 2026-11-24
-modified: 2026-11-24
+modified: 2026-12-12
 conflict: Groudon and Kyogre bring the climate into perpetual imbalance.
 chronologicalOrder: 1
 storyDate: 2020-01

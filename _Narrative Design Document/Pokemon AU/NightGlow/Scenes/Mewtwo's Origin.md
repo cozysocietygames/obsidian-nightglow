@@ -1,6 +1,6 @@
 ---
 type: scene
-title: Mewtwo is Born
+title: Mewtwo's Origin
 id: e547a462-5501-4346-aeae-94239b40aced
 sequence: 1
 status: idea
@@ -10,7 +10,7 @@ tags:
 wordcount: 32
 charcount: 190
 created: 2026-11-24
-modified: 2026-11-24
+modified: 2026-12-12
 synopsis: Team Rocket creates Mewtwo.
 characters:
   - "[[Mewtwo]]"

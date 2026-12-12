@@ -9,7 +9,7 @@ status: idea
 wordcount: 0
 charcount: 0
 created: 2026-11-24
-modified: 2026-12-11
+modified: 2026-12-12
 pov: "[[Pepper's Mom]]"
 characters:
   - "[[Pepper's Dad]]"

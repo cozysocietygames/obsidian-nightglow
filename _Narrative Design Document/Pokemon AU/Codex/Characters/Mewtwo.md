@@ -2,7 +2,7 @@
 type: character
 name: Mewtwo
 created: 2026-11-24
-modified: 2026-11-24
+modified: 2026-12-12
 role: Supporting
 occupation: Legendary Pokemon
 caseSensitive: false

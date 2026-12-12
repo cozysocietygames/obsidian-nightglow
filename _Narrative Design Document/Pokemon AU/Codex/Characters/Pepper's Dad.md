@@ -20,4 +20,5 @@ relations:
     relationId: 83219827-640b-4ae2-b8e9-06cca9e2cff8
     twoWay: false
 role: Supporting
+caseSensitive: false
 ---

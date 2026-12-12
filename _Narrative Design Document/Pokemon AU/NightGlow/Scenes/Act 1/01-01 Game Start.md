@@ -4,7 +4,7 @@ title: Game Start
 id: ae4111ff-b82c-48d0-bfde-dcacdf58fc85
 act: 1
 chapter: 1
-sequence: 1
+sequence: 9
 pov: "[[Player Character]]"
 characters:
   - "[[Player Character]]"
@@ -16,7 +16,7 @@ tags:
 wordcount: 12
 charcount: 89
 created: 2026-11-24
-modified: 2026-11-24
+modified: 2026-12-12
 storyDate: 2027-01-01
 chronologicalOrder: 9
 ---

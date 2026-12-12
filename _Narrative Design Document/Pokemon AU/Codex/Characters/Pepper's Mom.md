@@ -19,5 +19,13 @@ relations:
     targetType: character
     relationId: 8666804a-b180-46fc-a06a-4755e5c6755c
     twoWay: false
+  - category: romantic
+    type: spouse
+    target: Pepper's Dad
+    targetId: ce4b69d3-c369-4a62-9b75-bef22de856ae
+    targetType: character
+    relationId: cf28801d-ba15-4a14-aab6-5d18be16a4af
+    inverseType: spouse
 role: Supporting
+caseSensitive: false
 ---

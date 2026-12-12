@@ -16,5 +16,7 @@ characters:
   - "[[Pepper's Mom]]"
 storyDate: 2026-01-01
 chronologicalOrder: 8
+tags:
+  - black-velvet
 ---
 

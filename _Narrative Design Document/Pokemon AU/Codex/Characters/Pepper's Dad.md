@@ -19,6 +19,12 @@ relations:
     targetType: character
     relationId: 83219827-640b-4ae2-b8e9-06cca9e2cff8
     twoWay: false
+  - category: romantic
+    type: spouse
+    target: Pepper's Mom
+    targetId: f27a1abe-9965-4e3d-8ae4-7bf359061b44
+    targetType: character
+    relationId: cf28801d-ba15-4a14-aab6-5d18be16a4af
 role: Supporting
 caseSensitive: false
 ---

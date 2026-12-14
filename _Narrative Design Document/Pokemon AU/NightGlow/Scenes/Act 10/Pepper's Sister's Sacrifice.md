@@ -17,11 +17,11 @@ charcount: 26
 created: 2026-11-24
 modified: 2026-12-14
 storyDate: 2020-01
-chronologicalOrder: 2
-timeline_strand: black-velvet
-timeline_mode: linear
+timeline_mode: flashback
 payoff_scenes:
   - "[[Mewtwo's Contemplation|Mewtwo's Contemplation]]"
+chronologicalOrder: 6
+timeline_strand: before-gamestart
 ---
 
 Pepper's Sister saves her.

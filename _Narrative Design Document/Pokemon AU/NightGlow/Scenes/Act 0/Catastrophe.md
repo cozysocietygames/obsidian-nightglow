@@ -11,9 +11,9 @@ tags:
 wordcount: 92
 charcount: 548
 created: 2026-11-24
-modified: 2026-12-12
+modified: 2026-12-14
 conflict: Groudon and Kyogre bring the climate into perpetual imbalance.
-chronologicalOrder: 1
+chronologicalOrder: 5
 storyDate: 2020-01
 arcPoint: true
 synopsis: In a universe where Rayquaza never came, the world is left in shambles. Those left behind must contend with the nature of the new world and rebuild civilization.

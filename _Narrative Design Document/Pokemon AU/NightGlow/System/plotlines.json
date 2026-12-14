@@ -1,5 +1,10 @@
 {
-  "tagColors": {},
+  "tagColors": {
+    "mewtwo-life": "#ca86c4",
+    "black-velvet": "#5c0099",
+    "_main-storyline": "#ffffff",
+    "pepper": "#d60036"
+  },
   "tagTypeOverrides": {},
   "plotlineDescriptions": {
     "_main-storyline": "Tracks events that directly involve the PC",

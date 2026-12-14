@@ -11,13 +11,15 @@ characters:
   - "[[Pepper's Mom]]"
 status: idea
 wordcount: 21
-charcount: 126
+charcount: 128
 created: 2026-11-24
-modified: 2026-12-12
+modified: 2026-12-14
 storyDate: 2021-01-01
 tags:
   - black-velvet
   - mewtwo-life
-chronologicalOrder: 7
+chronologicalOrder: 8
+timeline_mode: flashback
+timeline_strand: before-gamestart
 ---
 - Mewtwo had a falling out with the parents because the parents wanted to clone legendaries and take control of them themselves.

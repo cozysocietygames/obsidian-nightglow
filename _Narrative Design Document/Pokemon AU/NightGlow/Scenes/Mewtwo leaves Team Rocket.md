@@ -13,8 +13,8 @@ synopsis: Team Rocket creates Mewtwo but he breaks free of their control.
 wordcount: 18
 charcount: 98
 created: 2026-11-24
-modified: 2026-12-12
-chronologicalOrder: 4
+modified: 2026-12-14
+chronologicalOrder: 2
 timeline_mode: mythic
 timeline_strand: mewtwo-life-strand
 pov: "[[Mewtwo]]"

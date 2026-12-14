@@ -16,9 +16,9 @@ tags:
 wordcount: 12
 charcount: 89
 created: 2026-11-24
-modified: 2026-12-12
+modified: 2026-12-14
 storyDate: 2027-01-01
-chronologicalOrder: 10
+chronologicalOrder: 15
 ---
 
 - Player Character meets Professor Fern.

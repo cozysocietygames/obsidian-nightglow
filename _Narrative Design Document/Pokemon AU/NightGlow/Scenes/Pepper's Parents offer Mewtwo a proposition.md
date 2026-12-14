@@ -15,9 +15,11 @@ tags:
 wordcount: 320
 charcount: 1814
 created: 2026-12-12
-modified: 2026-12-12
+modified: 2026-12-14
 storyDate: 2026-02-01
-chronologicalOrder: 9
+chronologicalOrder: 10
+timeline_mode: flashback
+timeline_strand: before-gamestart
 ---
 They try to win back Mewtwo's friendship by offering control over the clones.
 - They have two devices: one tailored for Velvet’s parents, and one tailored for Mewtwo. They promise Mewtwo that if he takes the offer, they will destroy their device. Of course, if Mewtwo refuses, then they’d have no choice but to destroy Mewtwo’s device and to take it upon themselves to control them (implying Mewtwo would be out of the picture)… But they know that humans holding control over clones has a bad history, which is why they wanted to offer the proposal to Mewtwo.

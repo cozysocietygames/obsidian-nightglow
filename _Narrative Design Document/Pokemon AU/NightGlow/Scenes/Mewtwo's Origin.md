@@ -7,15 +7,15 @@ status: idea
 conflict: Mewtwo is used by Team Rocket for evil deeds.
 tags:
   - mewtwo-life
-wordcount: 32
-charcount: 190
+wordcount: 55
+charcount: 340
 created: 2026-11-24
-modified: 2026-12-12
+modified: 2026-12-14
 synopsis: Team Rocket creates Mewtwo.
 characters:
   - "[[Mewtwo]]"
   - "[[Giovanni]]"
-chronologicalOrder: 3
+chronologicalOrder: 1
 timeline_mode: mythic
 timeline_strand: mewtwo-life-strand
 pov: "[[Mewtwo]]"

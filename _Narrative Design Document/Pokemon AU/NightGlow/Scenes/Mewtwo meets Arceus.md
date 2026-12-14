@@ -12,10 +12,11 @@ status: idea
 tags:
   - mewtwo-life
 wordcount: 13
-charcount: 80
+charcount: 82
 created: 2026-12-12
-modified: 2026-12-12
+modified: 2026-12-14
 timeline_mode: mythic
 act: -1
+chronologicalOrder: 3
 ---
  - Mewtwo meets Arceus, and understands that there are powers far greater than him.

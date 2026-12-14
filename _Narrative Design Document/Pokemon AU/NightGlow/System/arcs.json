@@ -6,7 +6,8 @@
       "Scenes/Act 0/Catastrophe.md",
       "Scenes/Act 1/Game Start.md"
     ],
-    "description": "Tracks events that directly involve the PC"
+    "description": "Tracks events that directly involve the PC",
+    "color": "#ffffff"
   },
   {
     "id": "80ebaf86-9f03-4150-858c-82673b71ff98",
@@ -19,7 +20,8 @@
       "Scenes/Pepper's Parents offer Mewtwo a proposition.md",
       "Scenes/Mewtwo erases Pepper's memory.md"
     ],
-    "description": "Tracks the development of Black Velvet."
+    "description": "Tracks the development of Black Velvet.",
+    "color": "#5c0099"
   },
   {
     "id": "dde551d4-670c-46fb-8e0f-59facc4ff8df",
@@ -34,6 +36,19 @@
       "Scenes/Pepper's Parents offer Mewtwo a proposition.md",
       "Scenes/Mewtwo erases Pepper's memory.md"
     ],
-    "description": "Tracks Mewtwo's character development and sets them up for the ending in which he becomes a guardian of the clones."
+    "description": "Tracks Mewtwo's character development and sets them up for the ending in which he becomes a guardian of the clones.",
+    "color": "#ca86c4"
+  },
+  {
+    "id": "6bf5215b-d6cf-43aa-b312-ad84fa7a1ee5",
+    "name": "pepper",
+    "sceneIds": [
+      "Scenes/Act 10/Pepper's Sister's Sacrifice.md",
+      "Scenes/Pepper is adopted by Red's parent.md",
+      "Scenes/Pepper regularly sends intel to BV.md",
+      "Scenes/Pepper's Dad asks for DNA samples of Red's Pokemon.md",
+      "Scenes/Mewtwo erases Pepper's memory.md"
+    ],
+    "color": "#d60036"
   }
 ]

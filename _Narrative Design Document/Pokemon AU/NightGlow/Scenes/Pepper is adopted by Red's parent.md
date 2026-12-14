@@ -14,7 +14,9 @@ chapter: 1
 sequence: 12
 tags:
   - pepper
-timeline_mode: mythic
+timeline_mode: flashback
+chronologicalOrder: 11
+timeline_strand: before-gamestart
 ---
 Working undercover for Black Velvet, Pepper lets herself be found and adopted by Red's parent.
 

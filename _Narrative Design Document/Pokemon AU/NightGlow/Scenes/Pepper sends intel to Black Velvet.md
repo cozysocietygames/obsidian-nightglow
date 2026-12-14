@@ -10,5 +10,8 @@ wordcount: 29
 charcount: 188
 created: 2026-12-14
 modified: 2026-12-14
+tags:
+  - pepper
+timeline_mode: timeskip
 ---
 Over time, Pepper sends intel to Black Velvet about how the UPL operates. She sends them intel on their organizational weaknesses, along with intel on their individual battling strategies. 

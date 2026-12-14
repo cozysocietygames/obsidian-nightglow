@@ -11,10 +11,11 @@ characters:
 status: idea
 tags:
   - black-velvet
+  - pepper
 wordcount: 4
 charcount: 26
 created: 2026-11-24
-modified: 2026-12-12
+modified: 2026-12-14
 storyDate: 2020-01
 chronologicalOrder: 2
 timeline_strand: black-velvet

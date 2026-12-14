@@ -12,6 +12,7 @@ status: idea
 tags:
   - black-velvet
   - mewtwo-life
+  - pepper
 wordcount: 33
 charcount: 207
 created: 2026-12-12

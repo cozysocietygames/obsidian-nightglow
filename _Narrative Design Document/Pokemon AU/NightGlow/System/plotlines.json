@@ -1,5 +1,9 @@
 {
   "tagColors": {},
   "tagTypeOverrides": {},
-  "plotlineDescriptions": {}
+  "plotlineDescriptions": {
+    "_main-storyline": "Tracks events that directly involve the PC",
+    "black-velvet": "Tracks the development of Black Velvet.",
+    "mewtwo-life": "Tracks Mewtwo's character development and sets them up for the ending in which he becomes a guardian of the clones."
+  }
 }

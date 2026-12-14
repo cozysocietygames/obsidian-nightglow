@@ -12,5 +12,7 @@ wordcount: 46
 charcount: 257
 created: 2026-12-14
 modified: 2026-12-14
+characters:
+  - "[[Pepper's Dad]]"
 ---
 In preparation for the upcoming operations of Black Velvet, Pepper's Dad decides that no contingency is too far, he asks Pepper to collect the DNA samples of Red's Pokemon, so that he has material to clone them if the worst case scenario ever comes to pass.

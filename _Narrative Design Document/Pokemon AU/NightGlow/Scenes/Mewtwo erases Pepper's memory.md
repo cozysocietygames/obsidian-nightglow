@@ -21,4 +21,6 @@ chronologicalOrder: 14
 timeline_mode: flashback
 timeline_strand: before-gamestart
 ---
-- On speaking terms once more, Mewtwo helps Pepper’s mom with a personal favor: erasing Pepper’s memory. Mewtwo agrees, because he also believes that Pepper should have the choice not to follow Black Velvet.
+When Pepper's Mom realizes that Pepper is experiencing internal conflict about her father's request, she begins to see just how much turmoil she has been in by being an agent. She sees how happy she is that she gets to be a beloved child with the UPL, how happy she is to be pampered as a little sister by Red and his Pikachu, which makes it hard for her to 
+
+On speaking terms once more, Mewtwo helps Pepper’s mom with a personal favor: erasing Pepper’s memory. Mewtwo agrees, because he also believes that Pepper should have the choice not to follow Black Velvet.

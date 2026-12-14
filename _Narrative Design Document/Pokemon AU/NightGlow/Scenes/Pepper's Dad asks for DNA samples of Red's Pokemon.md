@@ -1,0 +1,16 @@
+---
+type: scene
+title: Pepper's Dad asks for DNA samples of Red's Pokemon
+id: 537064b4-b7e3-4325-af68-36295558e0c1
+chapter: 1
+sequence: 14
+pov: "[[Pepper]]"
+status: idea
+tags:
+  - pepper
+wordcount: 46
+charcount: 257
+created: 2026-12-14
+modified: 2026-12-14
+---
+In preparation for the upcoming operations of Black Velvet, Pepper's Dad decides that no contingency is too far, he asks Pepper to collect the DNA samples of Red's Pokemon, so that he has material to clone them if the worst case scenario ever comes to pass.

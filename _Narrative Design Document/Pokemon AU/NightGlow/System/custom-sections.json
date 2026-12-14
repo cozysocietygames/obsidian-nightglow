@@ -2,7 +2,8 @@
   "characterCustomSections": [],
   "locationCustomSections": [],
   "codexCategoryCustomSections": {
-    "lore": []
+    "lore": [],
+    "organizations": []
   },
   "codexVisualGroups": {
     "character": [
@@ -38,12 +39,14 @@
     ],
     "location": [],
     "items": [],
-    "lore": []
+    "lore": [],
+    "organizations": []
   },
   "customLocationTypes": [],
   "codexCustomCategories": [],
   "codexEnabledCategories": [
     "items",
-    "lore"
+    "lore",
+    "organizations"
   ]
 }

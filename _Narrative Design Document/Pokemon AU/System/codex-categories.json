@@ -2,6 +2,7 @@
   "codexCustomCategories": [],
   "codexEnabledCategories": [
     "items",
-    "lore"
+    "lore",
+    "organizations"
   ]
 }
